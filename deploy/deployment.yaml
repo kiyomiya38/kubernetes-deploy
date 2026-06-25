@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
         - name: nginx
-          image: kiyo37/kubernetes-cicd:202606251431
+          image: kiyo37/kubernetes-cicd:202606251459
           ports:
             - containerPort: 80
